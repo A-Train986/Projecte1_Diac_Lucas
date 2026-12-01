@@ -1,0 +1,36 @@
+/* ============================================================
+   Tipo de letra de prueba: Poppins (incluida en assets/fonts,
+   funciona sin internet).
+   Para volver a la letra original, borra la línea que enlaza
+   "assets/css/fuente.css" en los archivos .html.
+   Para probar otra, cambia el nombre en font-family (más abajo).
+   ============================================================ */
+
+@font-face {
+	font-family: "Poppins";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("../fonts/poppins-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Poppins";
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url("../fonts/poppins-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Poppins";
+	font-style: normal;
+	font-weight: 800;
+	font-display: swap;
+	src: url("../fonts/poppins-latin-800-normal.woff2") format("woff2");
+}
+
+body, input, select, textarea, button, .button,
+h1, h2, h3, h4, h5, h6 {
+	font-family: "Poppins", "Open Sans", Helvetica, sans-serif;
+}
